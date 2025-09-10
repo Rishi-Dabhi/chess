@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  background: #111;
+  color: #eee;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.menu {
+  text-align: center;
+}
+
+.menu h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.menu button {
+  padding: 10px 20px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  background: #4cafef;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.menu button:hover {
+  background: #3498db;
+}
+
+.join-section {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.join-section input {
+  padding: 10px;
+  width: 120px;
+  text-align: center;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  border: 1px solid #444;
+}
+
+.game-container {
+  text-align: center;
+  padding: 20px;
+}
+#click-to-move {
+  max-width: 500px;
+  margin: 20px auto;
+}
